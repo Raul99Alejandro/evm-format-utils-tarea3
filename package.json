@@ -1,0 +1,8 @@
+{
+  "name": "evm-format-utils",
+  "version": "0.1.0",
+  "description": "Utilidades para formatear direcciones y montos de tokens EVM.",
+  "license": "MIT",
+  "author": "Raul Aquino",
+  "main": "legacy/format.cjs"
+}
