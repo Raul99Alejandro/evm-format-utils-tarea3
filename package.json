@@ -1,8 +1,44 @@
 {
   "name": "evm-format-utils",
-  "version": "0.1.0",
-  "description": "Utilidades para formatear direcciones y montos de tokens EVM.",
-  "license": "MIT",
+  "version": "1.0.0",
+  "description": "Utilidades tipadas para formatear direcciones y montos de tokens EVM en interfaces Web3.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Raul99Alejandro/evm-format-utils-tarea3.git"
+  },
+  "keywords": [
+    "ethereum",
+    "evm",
+    "format",
+    "typescript",
+    "web3"
+  ],
   "author": "Raul Aquino",
-  "main": "legacy/format.cjs"
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  }
 }
